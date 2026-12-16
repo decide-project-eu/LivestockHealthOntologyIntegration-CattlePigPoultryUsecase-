@@ -1,0 +1,3 @@
+samples checked: 13
+samples with issues: 0
+conforms (no violations): True

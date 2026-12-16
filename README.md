@@ -27,9 +27,9 @@ Once the data is converted into RDF, the notebook constructs a knowledge graph, 
 
 The [notebook](https://github.com/decide-project-eu/LivestockHealthOntologyIntegration-CattlePigPoultryUsecase-/blob/main/PigPoultryCattleUsecase.ipynb) also provides a set of SPARQL query in step 5 tailored for poultry, pig, and cattle use cases. Theis query enable users to retrieve specific information from the knowledge graph, and shows a comprehensive view of livestock health data in a multi-layered structure as shown below
 
-![Query](https://github.com/decide-project-eu/LivestockHealthOntologyIntegration-CattlePigPoultryUsecase-/assets/126476000/0ed960e3-d393-49bd-8acb-2b3072f0763c)
+![Query](images/sparql_query.png)
 
-![Result](https://github.com/decide-project-eu/LivestockHealthOntologyIntegration-CattlePigPoultryUsecase-/assets/126476000/e5e96cc3-4d7c-4993-a3f3-ee9954e67f9d)
+![Result](images/query_result.png)
 
 
 Furthermore, Tableau is used to create visualisation tools for each species. It's worth noting that the tool was initially implemented successfully for cattle case and then replicated for other species.The implementations for each species tool can be found in the DECIDE project's species case studies on GitHub at the following link: https://decide-project-eu.github.io/case-studies-website/. For Demonstartion purpose following diagrams show cattle and poultry barometer respectively.
@@ -43,6 +43,19 @@ Furthermore, Tableau is used to create visualisation tools for each species. It'
 
 Since it's under development and receiving new data, some errors and changes may be expected.
 
+
+## Validation with SHACL
+
+The RDF data written by the notebook (`output.rdf`) can be checked with SHACL shapes for the Livestock Health Ontology. The shapes state which properties a cattle, pig or poultry sample must have and which values are allowed.
+
+```bash
+pip install pyshacl
+python shacl/validate_output.py
+```
+
+The folder `shacl/` holds the shapes (`lho-shapes.ttl`), the script, and the result for the demonstration data (`validation_summary.txt`, `validation_report.ttl`). The 13 demonstration samples (3 cattle, 4 pig, 6 poultry) pass with no violations and no warnings. The demonstration data and the ontology file follow LHO version 1.5.
+
+The shapes are maintained, with example records for cattle, pigs, poultry and salmon, at https://github.com/sabanoor8867/SHACL-Validation.
 
 Throughout the notebook, best practices for FAIR data management are emphasized, ensuring that the integrated data remains Findable, Accessible, Interoperable, and Reusable. Additionally, the use of ontologies and RDF enhances the Semantic richness of the data, enabling more advanced analysis and integration with other datasets in the future.
 

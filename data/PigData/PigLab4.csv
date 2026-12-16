@@ -1,5 +1,5 @@
 SampleNumber,Date,Province,Pathogen,Result,SampleType,DiagnosticTest,Country,Breed,Lab_Reference,PigStage
-1,01/07/2020,Valencia,Mycoplasmahyopneumoniae,0,Tissue,PCR,Spain,Meat,4,Weaning
-1,01/07/2020,Valencia,SwineInfluenzaVirus,1,Tissue,PCR,Spain,Meat,4,Weaning
-2,01/07/2020,Valencia,Mycoplasmahyopneumoniae,1,Tissue,PCR,Spain,Meat,4,Weaning
-2,01/07/2020,Madrid,SwineInfluenzaVirus,1,Tissue,PCR,Spain,Meat,4,Finishing
+1,2020-07-01,Valencia,Mycoplasma_hyopneumoniae,0,Tissue,PCR,Spain,Meat,4,Weaning
+1,2020-07-01,Valencia,Swine_influenza_virus,1,Tissue,PCR,Spain,Meat,4,Weaning
+2,2020-07-01,Valencia,Mycoplasma_hyopneumoniae,1,Tissue,PCR,Spain,Meat,4,Weaning
+2,2020-07-01,Madrid,Swine_influenza_virus,1,Tissue,PCR,Spain,Meat,4,Finishing
