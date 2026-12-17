@@ -31,17 +31,17 @@ Tableau is used to create a visualisation tool for each species, called a barome
 
 ### Poultry
 
-SPARQL Query 5.1 retrieves the poultry samples with their pathogen, breed, production stage, sample type, country, and result. SPARQL Query 5.2 retrieves all literal data properties and their values for one flock. The properties in the result describe the flock: its identifier, the veterinarian, the hatch date, the removal date, the growth curve, and whether birds were removed (thinned) during the production cycle.
+SPARQL Query oultry sample-level diagnostic data, retrieves the poultry samples with their pathogen, breed, production stage, sample type, country, and result. SPARQL Query 5.2 retrieves all literal data properties and their values for one flock. The properties in the result describe the flock: its identifier, the veterinarian, the hatch date, the removal date, the growth curve, and whether birds were removed (thinned) during the production cycle.
 
-**SPARQL Query 5.1. Poultry sample-level diagnostic data.**
+**SPARQL Query  Poultry sample-level diagnostic data.**
 
 ![SPARQL Query 5.1](images/query_5_1.png)
 
 Result on the demonstration data (`results/` holds the same table as a CSV file):
 
-![Result of SPARQL Query 5.1](images/result_5_1.png)
+![Result of SPARQL Query Flock-level production data of one flock](images/result_5_1.png)
 
-**SPARQL Query 5.2. Flock-level production data of one flock.**
+**SPARQL Query  Flock-level production data of one flock.**
 
 ![SPARQL Query 5.2](images/query_5_2.png)
 
