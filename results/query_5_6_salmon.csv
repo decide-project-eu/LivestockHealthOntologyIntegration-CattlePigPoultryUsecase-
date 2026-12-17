@@ -1,0 +1,11 @@
+Sample,Mortality,ActualBiomass,WaterType,Country,LocalAuthority,Date
+Lab1SalmonSample_0,0.0,0,Seawater,Scotland,Highland,2024-12-01
+Lab1SalmonSample_1,1708.1,149,Seawater,Scotland,ArgyllandBute,2024-12-01
+Lab1SalmonSample_2,21968.81,1840,Seawater,Scotland,Highland,2024-12-01
+Lab1SalmonSample_3,820.0,575,Seawater,Scotland,ArgyllandBute,2024-12-01
+Lab1SalmonSample_4,0.0,0,Seawater,Scotland,ShetlandIslands,2024-12-01
+Lab1SalmonSample_5,0.0,0,Seawater,Scotland,Highland,2024-12-01
+Lab1SalmonSample_6,5846.0,1815,Seawater,Scotland,Highland,2024-12-01
+Lab1SalmonSample_7,10611.0,798,Seawater,Scotland,EileanSiar,2024-12-01
+Lab1SalmonSample_8,0.0,0,Seawater,Scotland,EileanSiar,2024-12-01
+Lab1SalmonSample_9,0.0,0,Seawater,Scotland,EileanSiar,2024-12-01

@@ -1,0 +1,17 @@
+Sample,Pathogen,Breed,ProductionStage,SampleType,DiagnosticTest,Country,Result
+Lab1CattleSample_0,PM,Beef,,Autopsy,PCR,TheNetherlands,1
+Lab1CattleSample_1,BRSV,Dairy,,BAL,Culture,TheNetherlands,1
+Lab1CattleSample_2,MH,Mixed,,Swab,Culture,TheNetherlands,0
+Lab1PoultrySample_0,QX,Meat,Broiler,SS,,TheNetherlands,1
+Lab1PoultrySample_1,QX,Meat,Broiler,SS,,TheNetherlands,1
+Lab1PoultrySample_2,QX,Meat,Broiler,SS,,TheNetherlands,1
+Lab1PoultrySample_3,793B,Meat,Broiler,SS,,TheNetherlands,1
+Lab1PoultrySample_4,Mass,Meat,Broiler,SS,,TheNetherlands,1
+Lab1PoultrySample_5,QX,Meat,Broiler,SS,,TheNetherlands,1
+Lab4PigSample_0,Mycoplasma_hyopneumoniae,Meat,Weaning,Tissue,PCR,Spain,0
+Lab4PigSample_1,Swine_influenza_virus,Meat,Weaning,Tissue,PCR,Spain,1
+Lab4PigSample_2,Mycoplasma_hyopneumoniae,Meat,Weaning,Tissue,PCR,Spain,1
+Lab4PigSample_3,Swine_influenza_virus,Meat,Finishing,Tissue,PCR,Spain,1
+Lab4PigSample_4,Mycoplasma_hyopneumoniae,Meat,Finishing,Tissue,PCR,Spain,1
+Lab4PigSample_5,Swine_influenza_virus,Meat,Weaning,Fluid,PCR,Spain,1
+Lab4PigSample_6,Mycoplasma_hyopneumoniae,Meat,Weaning,Fluid,PCR,Spain,1

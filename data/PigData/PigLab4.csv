@@ -3,3 +3,6 @@ SampleNumber,Date,Province,Pathogen,Result,SampleType,DiagnosticTest,Country,Bre
 1,2020-07-01,Valencia,Swine_influenza_virus,1,Tissue,PCR,Spain,Meat,4,Weaning
 2,2020-07-01,Valencia,Mycoplasma_hyopneumoniae,1,Tissue,PCR,Spain,Meat,4,Weaning
 2,2020-07-01,Madrid,Swine_influenza_virus,1,Tissue,PCR,Spain,Meat,4,Finishing
+3,2020-07-02,Madrid,Mycoplasma_hyopneumoniae,1,Tissue,PCR,Spain,Meat,4,Finishing
+4,2020-07-03,Valencia,Swine_influenza_virus,1,Fluid,PCR,Spain,Meat,4,Weaning
+5,2020-07-03,Madrid,Mycoplasma_hyopneumoniae,1,Fluid,PCR,Spain,Meat,4,Weaning

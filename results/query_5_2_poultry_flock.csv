@@ -1,0 +1,7 @@
+property,label,value
+CS32,hasFlockID,1
+CS33,hasVetID,101
+CS34,hasHatchDate,2021-03-01
+CS35,hasRemovalDate,2021-04-12
+CS36,hasGrowthCurve,Standard
+CS37,hasThinned,1

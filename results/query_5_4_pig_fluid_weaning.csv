@@ -1,0 +1,3 @@
+Sample,Pathogen,Breed,SampleType,DiagnosticTest,ProductionStage,Province,Country,Result
+Lab4PigSample_5,Swine_influenza_virus,Meat,Fluid,PCR,Weaning,Valencia,Spain,1
+Lab4PigSample_6,Mycoplasma_hyopneumoniae,Meat,Fluid,PCR,Weaning,Madrid,Spain,1

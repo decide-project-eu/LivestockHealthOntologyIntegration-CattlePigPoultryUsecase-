@@ -4,58 +4,28 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
 >
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab4PigSample_0">
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab4PigSample_3">
     <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PigSample"/>
     <rdfs:comment xml:lang="en">An individual representing a sample from a Pig and Piglets.</rdfs:comment>
-    <LHO:hasPathogen rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Mycoplasma_hyopneumoniae"/>
+    <LHO:hasPathogen rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Swine_influenza_virus"/>
     <LHO:hasBreed rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Meat"/>
     <LHO:hasDiagnosticTest rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PCR"/>
     <LHO:hasCountry rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Spain"/>
-    <LHO:hasProvince rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Valencia"/>
-    <LHO:hasProductionStages rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Weaning"/>
+    <LHO:hasProvince rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Madrid"/>
+    <LHO:hasProductionStages rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Finishing"/>
     <LHO:hasSampleType rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Tissue"/>
-    <LHO:hasResult rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#0"/>
+    <LHO:hasResult rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#1"/>
     <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2020-07-01"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab1CattleSample_1">
-    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#CattleSample"/>
-    <rdfs:comment xml:lang="en">An individual representing a sample from a cattle.</rdfs:comment>
-    <LHO:hasPathogen rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#BRSV"/>
-    <LHO:hasBreed rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Dairy"/>
-    <LHO:hasDiagnosticTest rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Culture"/>
-    <LHO:hasCountry rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#TheNetherlands"/>
-    <LHO:hasProvince rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Gelderland"/>
-    <LHO:hasSampleType rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#BAL"/>
-    <LHO:hasResult rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#1"/>
-    <LHO:hasLabReference rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2"/>
-    <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2018-01-01"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Tissue">
-    <rdf:type rdf:resource="http://www.purl.org/decide#SampleType"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab1PoultrySample_1">
-    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PoultrySample"/>
-    <rdfs:comment xml:lang="en">An individual representing a sample from a Poultry or Chiken.</rdfs:comment>
-    <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2014-Q1"/>
-    <LHO:hasPathogen rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#QX"/>
-    <LHO:hasSampleType rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#SS"/>
-    <LHO:hasProvince rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Noord-Brabant"/>
-    <LHO:hasCountry rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#TheNetherlands"/>
-    <LHO:hasProductionStages rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Broiler"/>
-    <LHO:hasBreed rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Meat"/>
-    <LHO:hasResult rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#1"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab1PoultrySample_5">
-    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PoultrySample"/>
-    <rdfs:comment xml:lang="en">An individual representing a sample from a Poultry or Chiken.</rdfs:comment>
-    <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2014-Q1"/>
-    <LHO:hasPathogen rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#QX"/>
-    <LHO:hasSampleType rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#SS"/>
-    <LHO:hasProvince rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Noord-Brabant"/>
-    <LHO:hasCountry rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#TheNetherlands"/>
-    <LHO:hasProductionStages rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Broiler"/>
-    <LHO:hasBreed rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Meat"/>
-    <LHO:hasResult rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#1"/>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab1SalmonSample_8">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#SalmonSample"/>
+    <rdfs:comment xml:lang="en">An individual representing a monthly report of a salmon farm.</rdfs:comment>
+    <LHO:CS58 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#0.0"/>
+    <LHO:CS56 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#0"/>
+    <LHO:CS57 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Seawater"/>
+    <LHO:CS60 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#EileanSiar"/>
+    <LHO:hasCountry rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Scotland"/>
+    <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2024-12-01"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab4PigSample_2">
     <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PigSample"/>
@@ -70,9 +40,145 @@
     <LHO:hasResult rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#1"/>
     <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2020-07-01"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#SS">
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab1SalmonSample_0">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#SalmonSample"/>
+    <rdfs:comment xml:lang="en">An individual representing a monthly report of a salmon farm.</rdfs:comment>
+    <LHO:CS58 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#0.0"/>
+    <LHO:CS56 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#0"/>
+    <LHO:CS57 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Seawater"/>
+    <LHO:CS60 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Highland"/>
+    <LHO:hasCountry rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Scotland"/>
+    <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2024-12-01"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab1PoultrySample_4">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PoultrySample"/>
+    <rdfs:comment xml:lang="en">An individual representing a sample from a Poultry or Chiken.</rdfs:comment>
+    <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2014-Q1"/>
+    <LHO:hasPathogen rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Mass"/>
+    <LHO:hasSampleType rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#SS"/>
+    <LHO:hasProvince rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Limburg"/>
+    <LHO:hasCountry rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#TheNetherlands"/>
+    <LHO:hasProductionStages rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Broiler"/>
+    <LHO:hasBreed rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Meat"/>
+    <LHO:hasResult rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab1CattleSample_1">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#CattleSample"/>
+    <rdfs:comment xml:lang="en">An individual representing a sample from a cattle.</rdfs:comment>
+    <LHO:hasPathogen rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#BRSV"/>
+    <LHO:hasBreed rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Dairy"/>
+    <LHO:hasDiagnosticTest rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Culture"/>
+    <LHO:hasCountry rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#TheNetherlands"/>
+    <LHO:hasProvince rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Gelderland"/>
+    <LHO:hasSampleType rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#BAL"/>
+    <LHO:hasResult rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#1"/>
+    <LHO:hasLabReference rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2"/>
+    <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2018-01-01"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab1SalmonSample_9">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#SalmonSample"/>
+    <rdfs:comment xml:lang="en">An individual representing a monthly report of a salmon farm.</rdfs:comment>
+    <LHO:CS58 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#0.0"/>
+    <LHO:CS56 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#0"/>
+    <LHO:CS57 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Seawater"/>
+    <LHO:CS60 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#EileanSiar"/>
+    <LHO:hasCountry rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Scotland"/>
+    <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2024-12-01"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#BAL">
     <rdf:type rdf:resource="http://www.purl.org/decide#SampleType"/>
-    <rdfs:comment xml:lang="en">An individual representing SampleType for Poultry.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#FlockID_2">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#CS28"/>
+    <LHO:CS32>2</LHO:CS32>
+    <LHO:CS33>102</LHO:CS33>
+    <LHO:CS34 rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2021-05-10</LHO:CS34>
+    <LHO:CS35 rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2021-06-20</LHO:CS35>
+    <LHO:CS36>Standard</LHO:CS36>
+    <LHO:CS37 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</LHO:CS37>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab1SalmonSample_4">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#SalmonSample"/>
+    <rdfs:comment xml:lang="en">An individual representing a monthly report of a salmon farm.</rdfs:comment>
+    <LHO:CS58 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#0.0"/>
+    <LHO:CS56 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#0"/>
+    <LHO:CS57 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Seawater"/>
+    <LHO:CS60 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#ShetlandIslands"/>
+    <LHO:hasCountry rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Scotland"/>
+    <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2024-12-01"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab4PigSample_0">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PigSample"/>
+    <rdfs:comment xml:lang="en">An individual representing a sample from a Pig and Piglets.</rdfs:comment>
+    <LHO:hasPathogen rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Mycoplasma_hyopneumoniae"/>
+    <LHO:hasBreed rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Meat"/>
+    <LHO:hasDiagnosticTest rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PCR"/>
+    <LHO:hasCountry rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Spain"/>
+    <LHO:hasProvince rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Valencia"/>
+    <LHO:hasProductionStages rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Weaning"/>
+    <LHO:hasSampleType rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Tissue"/>
+    <LHO:hasResult rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#0"/>
+    <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2020-07-01"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#FlockID_1">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#CS28"/>
+    <LHO:CS32>1</LHO:CS32>
+    <LHO:CS33>101</LHO:CS33>
+    <LHO:CS34 rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2021-03-01</LHO:CS34>
+    <LHO:CS35 rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2021-04-12</LHO:CS35>
+    <LHO:CS36>Standard</LHO:CS36>
+    <LHO:CS37 rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</LHO:CS37>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab1PoultrySample_2">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PoultrySample"/>
+    <rdfs:comment xml:lang="en">An individual representing a sample from a Poultry or Chiken.</rdfs:comment>
+    <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2014-Q1"/>
+    <LHO:hasPathogen rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#QX"/>
+    <LHO:hasSampleType rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#SS"/>
+    <LHO:hasProvince rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Limburg"/>
+    <LHO:hasCountry rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#TheNetherlands"/>
+    <LHO:hasProductionStages rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Broiler"/>
+    <LHO:hasBreed rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Meat"/>
+    <LHO:hasResult rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab4PigSample_4">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PigSample"/>
+    <rdfs:comment xml:lang="en">An individual representing a sample from a Pig and Piglets.</rdfs:comment>
+    <LHO:hasPathogen rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Mycoplasma_hyopneumoniae"/>
+    <LHO:hasBreed rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Meat"/>
+    <LHO:hasDiagnosticTest rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PCR"/>
+    <LHO:hasCountry rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Spain"/>
+    <LHO:hasProvince rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Madrid"/>
+    <LHO:hasProductionStages rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Finishing"/>
+    <LHO:hasSampleType rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Tissue"/>
+    <LHO:hasResult rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#1"/>
+    <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2020-07-02"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#TheNetherlands">
+    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/NCIT_C25464"/>
+    <rdfs:comment xml:lang="en">An individual representing Country.</rdfs:comment>
+    <rdfs:comment xml:lang="en">An individual representing different Countries.</rdfs:comment>
+    <rdfs:label>The Netherland</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Broiler">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PoultryProductionStages"/>
+    <rdfs:comment xml:lang="en">An individual representing Productionstages of Poultry Data.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#North%20Brabant">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Province"/>
+    <rdfs:comment xml:lang="en">An individual representing different Province.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab1PoultrySample_0">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PoultrySample"/>
+    <rdfs:comment xml:lang="en">An individual representing a sample from a Poultry or Chiken.</rdfs:comment>
+    <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2014-Q1"/>
+    <LHO:hasPathogen rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#QX"/>
+    <LHO:hasSampleType rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#SS"/>
+    <LHO:hasProvince rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Noord-Brabant"/>
+    <LHO:hasCountry rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#TheNetherlands"/>
+    <LHO:hasProductionStages rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Broiler"/>
+    <LHO:hasBreed rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Meat"/>
+    <LHO:hasResult rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#1"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab4PigSample_1">
     <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PigSample"/>
@@ -87,35 +193,85 @@
     <LHO:hasResult rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#1"/>
     <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2020-07-01"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab1PoultrySample_0">
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Swine_influenza_virus">
+    <rdf:type rdf:resource="http://www.purl.org/decide#Pathogen"/>
+    <rdfs:comment xml:lang="en">An individual representing Pig pathogen.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab1SalmonSample_3">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#SalmonSample"/>
+    <rdfs:comment xml:lang="en">An individual representing a monthly report of a salmon farm.</rdfs:comment>
+    <LHO:CS58 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#820.0"/>
+    <LHO:CS56 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#575"/>
+    <LHO:CS57 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Seawater"/>
+    <LHO:CS60 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#ArgyllandBute"/>
+    <LHO:hasCountry rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Scotland"/>
+    <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2024-12-01"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Limburg">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Province"/>
+    <rdfs:comment xml:lang="en">An individual representing different Province.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PCR">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#DiagnosticTest"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab1SalmonSample_2">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#SalmonSample"/>
+    <rdfs:comment xml:lang="en">An individual representing a monthly report of a salmon farm.</rdfs:comment>
+    <LHO:CS58 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#21968.81"/>
+    <LHO:CS56 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#1840"/>
+    <LHO:CS57 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Seawater"/>
+    <LHO:CS60 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Highland"/>
+    <LHO:hasCountry rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Scotland"/>
+    <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2024-12-01"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#QX">
+    <rdf:type rdf:resource="http://www.purl.org/decide#Pathogen"/>
+    <rdfs:comment xml:lang="en">An individual representing Polutry Pathogen.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab1SalmonSample_7">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#SalmonSample"/>
+    <rdfs:comment xml:lang="en">An individual representing a monthly report of a salmon farm.</rdfs:comment>
+    <LHO:CS58 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#10611.0"/>
+    <LHO:CS56 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#798"/>
+    <LHO:CS57 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Seawater"/>
+    <LHO:CS60 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#EileanSiar"/>
+    <LHO:hasCountry rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Scotland"/>
+    <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2024-12-01"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab1PoultrySample_3">
     <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PoultrySample"/>
     <rdfs:comment xml:lang="en">An individual representing a sample from a Poultry or Chiken.</rdfs:comment>
     <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2014-Q1"/>
-    <LHO:hasPathogen rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#QX"/>
+    <LHO:hasPathogen rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#793B"/>
     <LHO:hasSampleType rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#SS"/>
-    <LHO:hasProvince rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Noord-Brabant"/>
+    <LHO:hasProvince rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Limburg"/>
     <LHO:hasCountry rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#TheNetherlands"/>
     <LHO:hasProductionStages rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Broiler"/>
     <LHO:hasBreed rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Meat"/>
     <LHO:hasResult rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#1"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab4PigSample_3">
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab4PigSample_5">
     <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PigSample"/>
     <rdfs:comment xml:lang="en">An individual representing a sample from a Pig and Piglets.</rdfs:comment>
     <LHO:hasPathogen rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Swine_influenza_virus"/>
     <LHO:hasBreed rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Meat"/>
     <LHO:hasDiagnosticTest rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PCR"/>
     <LHO:hasCountry rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Spain"/>
-    <LHO:hasProvince rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Madrid"/>
-    <LHO:hasProductionStages rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Finishing"/>
-    <LHO:hasSampleType rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Tissue"/>
+    <LHO:hasProvince rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Valencia"/>
+    <LHO:hasProductionStages rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Weaning"/>
+    <LHO:hasSampleType rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Fluid"/>
     <LHO:hasResult rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#1"/>
-    <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2020-07-01"/>
+    <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2020-07-03"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Meat">
-    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Breed"/>
-    <rdfs:comment xml:lang="en">An individual representing a Piglet breed which is Meat.</rdfs:comment>
-    <rdfs:comment xml:lang="en">An individual representing Breed Type.</rdfs:comment>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab1SalmonSample_1">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#SalmonSample"/>
+    <rdfs:comment xml:lang="en">An individual representing a monthly report of a salmon farm.</rdfs:comment>
+    <LHO:CS58 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#1708.1"/>
+    <LHO:CS56 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#149"/>
+    <LHO:CS57 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Seawater"/>
+    <LHO:CS60 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#ArgyllandBute"/>
+    <LHO:hasCountry rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Scotland"/>
+    <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2024-12-01"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab1CattleSample_0">
     <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#CattleSample"/>
@@ -130,102 +286,98 @@
     <LHO:hasLabReference rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2"/>
     <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2018-01-01"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#BRSV">
-    <rdf:type rdf:resource="http://www.purl.org/decide#Pathogen"/>
-    <rdfs:comment xml:lang="en">An individual representing a cattle breed of mixed meat and dairy type.</rdfs:comment>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab1SalmonSample_6">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#SalmonSample"/>
+    <rdfs:comment xml:lang="en">An individual representing a monthly report of a salmon farm.</rdfs:comment>
+    <LHO:CS58 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#5846.0"/>
+    <LHO:CS56 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#1815"/>
+    <LHO:CS57 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Seawater"/>
+    <LHO:CS60 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Highland"/>
+    <LHO:hasCountry rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Scotland"/>
+    <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2024-12-01"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PCR">
-    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#DiagnosticTest"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Culture">
-    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#DiagnosticTest"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Beef">
-    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Breed"/>
-    <rdfs:comment xml:lang="en">An individual representing a cattle breed of mixed meat and dairy type.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab1PoultrySample_3">
-    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PoultrySample"/>
-    <rdfs:comment xml:lang="en">An individual representing a sample from a Poultry or Chiken.</rdfs:comment>
-    <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2014-Q1"/>
-    <LHO:hasPathogen rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#793B"/>
-    <LHO:hasSampleType rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#SS"/>
-    <LHO:hasProvince rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Limburg"/>
-    <LHO:hasCountry rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#TheNetherlands"/>
-    <LHO:hasProductionStages rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Broiler"/>
-    <LHO:hasBreed rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Meat"/>
-    <LHO:hasResult rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#1"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Autopsy">
-    <rdf:type rdf:resource="http://www.purl.org/decide#SampleType"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2014-Q1">
-    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Date"/>
-    <rdfs:comment xml:lang="en">An individual representing a Particular Date.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#MH">
-    <rdf:type rdf:resource="http://www.purl.org/decide#Pathogen"/>
-    <rdfs:comment xml:lang="en">An individual representing a cattle breed of mixed meat and dairy type.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab1PoultrySample_2">
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab1PoultrySample_1">
     <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PoultrySample"/>
     <rdfs:comment xml:lang="en">An individual representing a sample from a Poultry or Chiken.</rdfs:comment>
     <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2014-Q1"/>
     <LHO:hasPathogen rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#QX"/>
     <LHO:hasSampleType rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#SS"/>
-    <LHO:hasProvince rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Limburg"/>
+    <LHO:hasProvince rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Noord-Brabant"/>
     <LHO:hasCountry rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#TheNetherlands"/>
     <LHO:hasProductionStages rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Broiler"/>
     <LHO:hasBreed rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Meat"/>
     <LHO:hasResult rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#1"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#793B">
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab4PigSample_6">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PigSample"/>
+    <rdfs:comment xml:lang="en">An individual representing a sample from a Pig and Piglets.</rdfs:comment>
+    <LHO:hasPathogen rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Mycoplasma_hyopneumoniae"/>
+    <LHO:hasBreed rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Meat"/>
+    <LHO:hasDiagnosticTest rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PCR"/>
+    <LHO:hasCountry rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Spain"/>
+    <LHO:hasProvince rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Madrid"/>
+    <LHO:hasProductionStages rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Weaning"/>
+    <LHO:hasSampleType rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Fluid"/>
+    <LHO:hasResult rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#1"/>
+    <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2020-07-03"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#MH">
     <rdf:type rdf:resource="http://www.purl.org/decide#Pathogen"/>
-    <rdfs:comment xml:lang="en">An individual representing Polutry Pathogen.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#0">
-    <rdf:type rdf:resource="http://www.purl.org/decide#SampleResult"/>
-    <rdfs:comment xml:lang="en">An individual representing Production stage .</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#1">
-    <rdf:type rdf:resource="http://www.purl.org/decide#SampleResult"/>
-    <rdfs:comment xml:lang="en">An individual representing Production stage .</rdfs:comment>
-    <rdfs:comment xml:lang="en">An individual representing pathogen result.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Swine_influenza_virus">
-    <rdf:type rdf:resource="http://www.purl.org/decide#Pathogen"/>
-    <rdfs:comment xml:lang="en">An individual representing Pig pathogen.</rdfs:comment>
+    <rdfs:comment xml:lang="en">An individual representing a cattle breed of mixed meat and dairy type.</rdfs:comment>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Mass">
     <rdf:type rdf:resource="http://www.purl.org/decide#Pathogen"/>
     <rdfs:comment xml:lang="en">An individual representing Polutry Pathogen.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab1PoultrySample_4">
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab1PoultrySample_5">
     <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PoultrySample"/>
     <rdfs:comment xml:lang="en">An individual representing a sample from a Poultry or Chiken.</rdfs:comment>
     <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2014-Q1"/>
-    <LHO:hasPathogen rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Mass"/>
+    <LHO:hasPathogen rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#QX"/>
     <LHO:hasSampleType rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#SS"/>
-    <LHO:hasProvince rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Limburg"/>
+    <LHO:hasProvince rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Noord-Brabant"/>
     <LHO:hasCountry rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#TheNetherlands"/>
     <LHO:hasProductionStages rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Broiler"/>
     <LHO:hasBreed rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Meat"/>
     <LHO:hasResult rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#1"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Mycoplasma_hyopneumoniae">
-    <rdf:type rdf:resource="http://www.purl.org/decide#Pathogen"/>
-    <rdfs:comment xml:lang="en">An individual representing Pig pathogen.</rdfs:comment>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#0">
+    <rdf:type rdf:resource="http://www.purl.org/decide#SampleResult"/>
+    <rdfs:comment xml:lang="en">An individual representing Production stage .</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Dairy">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Breed"/>
+    <rdfs:comment xml:lang="en">An individual representing a cattle breed of mixed meat and dairy type.</rdfs:comment>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Valencia">
     <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Province"/>
     <rdfs:comment xml:lang="en">An individual representing different Province.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Swab">
-    <rdf:type rdf:resource="http://www.purl.org/decide#SampleType"/>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab1SalmonSample_5">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#SalmonSample"/>
+    <rdfs:comment xml:lang="en">An individual representing a monthly report of a salmon farm.</rdfs:comment>
+    <LHO:CS58 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#0.0"/>
+    <LHO:CS56 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#0"/>
+    <LHO:CS57 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Seawater"/>
+    <LHO:CS60 rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Highland"/>
+    <LHO:hasCountry rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Scotland"/>
+    <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2024-12-01"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Madrid">
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Noord-Brabant">
     <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Province"/>
     <rdfs:comment xml:lang="en">An individual representing different Province.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Meat">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Breed"/>
+    <rdfs:comment xml:lang="en">An individual representing a Piglet breed which is Meat.</rdfs:comment>
+    <rdfs:comment xml:lang="en">An individual representing Breed Type.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PM">
+    <rdf:type rdf:resource="http://www.purl.org/decide#Pathogen"/>
+    <rdfs:comment xml:lang="en">An individual representing a cattle breed of mixed meat and dairy type.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2020-07-03">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Date"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Lab1CattleSample_2">
     <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#CattleSample"/>
@@ -240,71 +392,85 @@
     <LHO:hasLabReference rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2"/>
     <LHO:hasDate rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2018-01-01"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#QX">
-    <rdf:type rdf:resource="http://www.purl.org/decide#Pathogen"/>
-    <rdfs:comment xml:lang="en">An individual representing Polutry Pathogen.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#TheNetherlands">
-    <rdf:type rdf:resource="http://purl.obolibrary.org/obo/NCIT_C25464"/>
-    <rdfs:comment xml:lang="en">An individual representing Country.</rdfs:comment>
-    <rdfs:comment xml:lang="en">An individual representing different Countries.</rdfs:comment>
-    <rdfs:label>The Netherland</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Broiler">
-    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PoultryProductionStages"/>
-    <rdfs:comment xml:lang="en">An individual representing Productionstages of Poultry Data.</rdfs:comment>
-  </rdf:Description>
   <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2018-01-01">
     <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Date"/>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#North%20Brabant">
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Tissue">
+    <rdf:type rdf:resource="http://www.purl.org/decide#SampleType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2014-Q1">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Date"/>
+    <rdfs:comment xml:lang="en">An individual representing a Particular Date.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Mycoplasma_hyopneumoniae">
+    <rdf:type rdf:resource="http://www.purl.org/decide#Pathogen"/>
+    <rdfs:comment xml:lang="en">An individual representing Pig pathogen.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Madrid">
     <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Province"/>
     <rdfs:comment xml:lang="en">An individual representing different Province.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Autopsy">
+    <rdf:type rdf:resource="http://www.purl.org/decide#SampleType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#BRSV">
+    <rdf:type rdf:resource="http://www.purl.org/decide#Pathogen"/>
+    <rdfs:comment xml:lang="en">An individual representing a cattle breed of mixed meat and dairy type.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Beef">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Breed"/>
+    <rdfs:comment xml:lang="en">An individual representing a cattle breed of mixed meat and dairy type.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#1">
+    <rdf:type rdf:resource="http://www.purl.org/decide#SampleResult"/>
+    <rdfs:comment xml:lang="en">An individual representing Production stage .</rdfs:comment>
+    <rdfs:comment xml:lang="en">An individual representing pathogen result.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Finishing">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PigProductionStages"/>
+    <rdfs:comment xml:lang="en">An individual representing Production stage .</rdfs:comment>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Spain">
     <rdf:type rdf:resource="http://purl.obolibrary.org/obo/NCIT_C25464"/>
     <rdfs:label>Spain</rdfs:label>
     <rdfs:comment xml:lang="en">An individual representing different Countries.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Gelderland">
-    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Province"/>
-    <rdfs:comment xml:lang="en">An individual representing different Province.</rdfs:comment>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#793B">
+    <rdf:type rdf:resource="http://www.purl.org/decide#Pathogen"/>
+    <rdfs:comment xml:lang="en">An individual representing Polutry Pathogen.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Weaning">
-    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PigProductionStages"/>
-    <rdfs:comment xml:lang="en">An individual representing Production stage .</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2020-07-01">
-    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Date"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Noord-Brabant">
-    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Province"/>
-    <rdfs:comment xml:lang="en">An individual representing different Province.</rdfs:comment>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Fluid">
+    <rdf:type rdf:resource="http://www.purl.org/decide#SampleType"/>
   </rdf:Description>
   <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Mixed">
     <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Breed"/>
     <rdfs:comment xml:lang="en">An individual representing a cattle breed of mixed meat and dairy type.</rdfs:comment>
   </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Finishing">
-    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PigProductionStages"/>
-    <rdfs:comment xml:lang="en">An individual representing Production stage .</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PM">
-    <rdf:type rdf:resource="http://www.purl.org/decide#Pathogen"/>
-    <rdfs:comment xml:lang="en">An individual representing a cattle breed of mixed meat and dairy type.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Dairy">
-    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Breed"/>
-    <rdfs:comment xml:lang="en">An individual representing a cattle breed of mixed meat and dairy type.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#BAL">
-    <rdf:type rdf:resource="http://www.purl.org/decide#SampleType"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Limburg">
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Gelderland">
     <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Province"/>
     <rdfs:comment xml:lang="en">An individual representing different Province.</rdfs:comment>
   </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2020-07-02">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Date"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Culture">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#DiagnosticTest"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2020-07-01">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Date"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Weaning">
+    <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#PigProductionStages"/>
+    <rdfs:comment xml:lang="en">An individual representing Production stage .</rdfs:comment>
+  </rdf:Description>
   <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#2">
     <rdf:type rdf:resource="http://www.purl.org/decide/LiveStockHealthOnto/LHO#LabReference"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#Swab">
+    <rdf:type rdf:resource="http://www.purl.org/decide#SampleType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.purl.org/decide/LiveStockHealthOnto/LHO#SS">
+    <rdf:type rdf:resource="http://www.purl.org/decide#SampleType"/>
+    <rdfs:comment xml:lang="en">An individual representing SampleType for Poultry.</rdfs:comment>
   </rdf:Description>
 </rdf:RDF>
