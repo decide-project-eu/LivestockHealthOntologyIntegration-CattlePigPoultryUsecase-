@@ -31,23 +31,23 @@ Tableau is used to create a visualisation tool for each species, called a barome
 
 ### Poultry
 
-SPARQL Query oultry sample-level diagnostic data, retrieves the poultry samples with their pathogen, breed, production stage, sample type, country, and result. SPARQL Query 5.2 retrieves all literal data properties and their values for one flock. The properties in the result describe the flock: its identifier, the veterinarian, the hatch date, the removal date, the growth curve, and whether birds were removed (thinned) during the production cycle.
+The first query retrieves the poultry samples with their pathogen, breed, production stage, sample type, country, and result. The second query retrieves all literal data properties and their values for one flock. The properties in the result describe the flock: its identifier, the veterinarian, the hatch date, the removal date, the growth curve, and whether birds were removed (thinned) during the production cycle.
 
-**SPARQL Query  Poultry sample-level diagnostic data.**
+**Query: Poultry sample-level diagnostic data**
 
-![SPARQL Query 5.1](images/query_5_1.png)
+![Query: Poultry sample-level diagnostic data](images/query_poultry_samples.png)
 
-Result on the demonstration data (`results/` holds the same table as a CSV file):
+Result on the demonstration data (`results/poultry_samples.csv`):
 
-![Result of SPARQL Query Flock-level production data of one flock](images/result_5_1.png)
+![Result: Poultry sample-level diagnostic data](images/result_poultry_samples.png)
 
-**SPARQL Query  Flock-level production data of one flock.**
+**Query: Flock-level production data of one flock**
 
-![SPARQL Query 5.2](images/query_5_2.png)
+![Query: Flock-level production data of one flock](images/query_poultry_flock.png)
 
-Result on the demonstration data (`results/` holds the same table as a CSV file):
+Result on the demonstration data (`results/poultry_flock.csv`):
 
-![Result of SPARQL Query 5.2](images/result_5_2.png)
+![Result: Flock-level production data of one flock](images/result_poultry_flock.png)
 
 **Poultry Barometer**
 
@@ -57,23 +57,23 @@ With the support of the poultry case group in DECIDE, the SPARQL query results a
 
 ### Pigs
 
-SPARQL Query 5.3 retrieves pig tissue samples that tested positive for a pathogen, taken during the finishing production stage. It filters results by sample type, production stage, and test result, returning related data like breed, country, province, and diagnostic test used. SPARQL Query 5.4 retrieves pig fluid samples that tested positive for a pathogen during the weaning production stage.
+The first query retrieves pig tissue samples that tested positive for a pathogen, taken during the finishing production stage. It filters results by sample type, production stage, and test result, returning related data like breed, country, province, and diagnostic test used. The second query retrieves pig fluid samples that tested positive for a pathogen during the weaning production stage.
 
-**SPARQL Query 5.3. Positive results in pig tissue samples during the finishing stage.**
+**Query: Positive results in pig tissue samples during the finishing stage**
 
-![SPARQL Query 5.3](images/query_5_3.png)
+![Query: Positive results in pig tissue samples during the finishing stage](images/query_pig_tissue_finishing.png)
 
-Result on the demonstration data (`results/` holds the same table as a CSV file):
+Result on the demonstration data (`results/pig_tissue_finishing.csv`):
 
-![Result of SPARQL Query 5.3](images/result_5_3.png)
+![Result: Positive results in pig tissue samples during the finishing stage](images/result_pig_tissue_finishing.png)
 
-**SPARQL Query 5.4. Positive results in pig fluid samples during the weaning stage.**
+**Query: Positive results in pig fluid samples during the weaning stage**
 
-![SPARQL Query 5.4](images/query_5_4.png)
+![Query: Positive results in pig fluid samples during the weaning stage](images/query_pig_fluid_weaning.png)
 
-Result on the demonstration data (`results/` holds the same table as a CSV file):
+Result on the demonstration data (`results/pig_fluid_weaning.csv`):
 
-![Result of SPARQL Query 5.4](images/result_5_4.png)
+![Result: Positive results in pig fluid samples during the weaning stage](images/result_pig_fluid_weaning.png)
 
 **Pig Barometer**
 
@@ -83,15 +83,15 @@ For the pig use case, the same visualisation approach is used as in the cattle c
 
 ### Cattle, pigs and poultry in one query
 
-SPARQL Query 5.5 retrieves samples and associated metadata from poultry, pig, and cattle health data with a focus on contagious diseases. The SELECT clause specifies the variables for retrieval and the WHERE clause defines a distinct pattern for each species. The UNION operator merges these patterns into a unified result. The results include samples from different labs, countries, and species. A dash means that the property is not recorded for this species.
+This query retrieves samples and associated metadata from poultry, pig, and cattle health data with a focus on contagious diseases. The SELECT clause specifies the variables for retrieval and the WHERE clause defines a distinct pattern for each species. The UNION operator merges these patterns into a unified result. The results include samples from different labs, countries, and species. A dash means that the property is not recorded for this species.
 
-**SPARQL Query 5.5. Samples and metadata across cattle, pigs, and poultry.**
+**Query: Samples and metadata across cattle, pigs, and poultry**
 
-![SPARQL Query 5.5](images/query_5_5.png)
+![Query: Samples and metadata across cattle, pigs, and poultry](images/query_cross_species.png)
 
-Result on the demonstration data (`results/` holds the same table as a CSV file):
+Result on the demonstration data (`results/cross_species.csv`):
 
-![Result of SPARQL Query 5.5](images/result_5_5.png)
+![Result: Samples and metadata across cattle, pigs, and poultry](images/result_cross_species.png)
 
 **Cattle Barometer**
 
@@ -101,15 +101,15 @@ The European Veterinary Barometer for Bovine Respiratory Diseases, called the Ca
 
 ### Salmon
 
-SPARQL Query 5.6 retrieves metadata about salmon farming samples, including mortalities (kg), actual biomass (tonnes), water type, country, local authority, and date.
+This query retrieves metadata about salmon farming samples, including mortalities (kg), actual biomass (tonnes), water type, country, local authority, and date.
 
-**SPARQL Query 5.6. Salmon records with mortality, biomass, water type, location, and date.**
+**Query: Salmon records with mortality, biomass, water type, location, and date**
 
-![SPARQL Query 5.6](images/query_5_6.png)
+![Query: Salmon records with mortality, biomass, water type, location, and date](images/query_salmon.png)
 
-Result on the demonstration data (`results/` holds the same table as a CSV file):
+Result on the demonstration data (`results/salmon.csv`):
 
-![Result of SPARQL Query 5.6](images/result_5_6.png)
+![Result: Salmon records with mortality, biomass, water type, location, and date](images/result_salmon.png)
 
 **Salmon Barometer**
 
