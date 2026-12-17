@@ -25,13 +25,13 @@ Once the data is converted into RDF, the notebook constructs a knowledge graph, 
 
 ## Queries, results and barometers for each species
 
-The [notebook](https://github.com/decide-project-eu/LivestockHealthOntologyIntegration-CattlePigPoultryUsecase-/blob/main/PigPoultryCattleUsecase.ipynb) runs each SPARQL query on the demonstration data and saves the result as a CSV file in the folder `results/`. The values in the results are LHO terms, shown without the prefix LHO. The demonstration data are in the folder `data/`. The cattle, pig, poultry and flock files hold a few example records. The salmon file holds ten monthly reports of Scottish salmon farms (December 2024).
+The [notebook](https://github.com/decide-project-eu/LivestockHealthOntologyIntegration-CattlePigPoultryUsecase-/blob/main/PigPoultryCattleUsecase.ipynb) runs each SPARQL query on the demonstration data and saves the result as a CSV file in the folder `results/`. The values in the results are LHO terms, shown without the prefix LHO. The demonstration data are in the folder `data/`. The cattle, pig and poultry files hold a few example records. The flock data are individuals of the ontology itself. The salmon file holds ten monthly reports of Scottish salmon farms (December 2024).
 
 Tableau is used to create a visualisation tool for each species, called a barometer. The tool was first implemented for the cattle case and then replicated for the other species. The implementation for each species can be found in the DECIDE case studies: https://decide-project-eu.github.io/case-studies-website/.
 
 ### Poultry
 
-The first query retrieves the poultry samples with their pathogen, breed, production stage, sample type, country, and result. The second query retrieves all literal data properties and their values for one flock. The properties in the result describe the flock: its identifier, the veterinarian, the hatch date, the removal date, the growth curve, and whether birds were removed (thinned) during the production cycle.
+The first query retrieves the poultry samples with their pathogen, breed, production stage, sample type, country, and result. The second query retrieves all literal data properties and their values for one flock, here the flock `FlockID_261895` of the ontology. The properties in the result describe the flock: its identifier, the veterinarian, the hatch date, the removal date, the growth curve, and whether birds were removed (thinned) during the production cycle.
 
 **Query: Poultry sample-level diagnostic data**
 

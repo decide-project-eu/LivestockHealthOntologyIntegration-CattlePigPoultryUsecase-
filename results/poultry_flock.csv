@@ -1,7 +1,8 @@
 property,label,value
-CS32,hasFlockID,1
-CS33,hasVetID,101
-CS34,hasHatchDate,2021-03-01
-CS35,hasRemovalDate,2021-04-12
-CS36,hasGrowthCurve,Standard
-CS37,hasThinned,1
+CS32,hasFlockID,261895
+CS33,hasVetID,164846
+CS34,hasHatchDate,2019-09-12
+CS35,hasRemovalDate,2019-11-05
+CS36,hasGrowthCurve,ALT
+CS37,hasThinned,0
+comment,,"An individual instance representing a specific, uniquely identified flock entity used to associate birds with a defined production or health unit or samples"
