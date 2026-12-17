@@ -122,16 +122,53 @@ Since it's under development and receiving new data, some errors and changes may
 
 ## Validation with SHACL
 
-The RDF data written by the notebook (`output.rdf`) can be checked with SHACL shapes for the Livestock Health Ontology. The shapes state which properties a cattle, pig, poultry or salmon sample must have and which values are allowed.
+Mapping to the ontology gives the data a common meaning, but it does not guarantee that every record is complete or written in the same format. The Shapes Constraint Language (SHACL), a standard of the World Wide Web Consortium, describes the conditions that RDF data must meet. SHACL shapes were written for the four sample classes of the LHO (version 1.5): one node shape per class, with property shapes that state which properties a sample must have, how many values each property may have, and which values are allowed. Two further shapes apply to all species.
+
+| Shape | Target class | What is checked | Severity |
+|---|---|---|---|
+| CattleSampleShape | CattleSample | One of the seven BRD pathogens; one result (0 or 1); one diagnostic test (PCR, Culture, or NPS); one sample type (BAL, Swab, Autopsy, TTA, Missing, or Unknown); one date written as YYYY-MM-DD or DD/MM/YYYY; one country | Violation |
+| PigSampleShape | PigSample | One of the four pig pathogens; one result (0 or 1); one diagnostic test; at most one production stage; one date written as YYYY-MM-DD; one country. The sample type is one of Tissue, Fluid, Swab, Feces, or Blood | Violation; warning for the sample type |
+| PoultrySampleShape | PoultrySample | One IB genotype of the Poultry Barometer list, or "other"; one result (0 or 1); one production stage; one sample type; one date written as YYYY-MM-DD or as a quarter (YYYY-Qn); one country | Violation |
+| SalmonSampleShape | SalmonSample | One mortality value; one actual biomass value; water type Seawater or Freshwater; at most one local authority; one date written as YYYY-MM-DD; one country | Violation |
+| PlaceholderValueShape | CattleSample, PigSample, PoultrySample | Province, breed, and production stage are not "nan"; "Missing" and "Unknown" are accepted, because they are categories of the barometer data | Warning |
+| DeclaredPropertyShape | All four sample classes | Every LHO property used in the data is declared in the ontology (constraint written in SPARQL) | Warning |
+
+Each result of the validation has one of two severity levels. A violation means that the record cannot be used as it is, for example because the test result is missing or the date cannot be read. A warning means that the record can be used but a value needs attention, for example a province written as "nan", which is left over from the conversion.
+
+### Result for the demonstration data of this repository
+
+The RDF data written by the notebook (`output.rdf`) can be checked with:
 
 ```bash
 pip install pyshacl
 python shacl/validate_output.py
 ```
 
-The folder `shacl/` holds the shapes (`lho-shapes.ttl`), the script, and the result for the demonstration data (`validation_summary.txt`, `validation_report.ttl`). The 26 demonstration records (3 cattle, 7 pig, 6 poultry, 10 salmon) pass with no violations and no warnings. The demonstration data and the ontology file follow LHO version 1.5.
+The folder `shacl/` holds the shapes (`lho-shapes.ttl`), the script, and the result (`validation_summary.txt`, `validation_report.ttl`).
 
-The shapes are maintained, with example records for cattle, pigs, poultry and salmon, at https://github.com/sabanoor8867/SHACL-Validation.
+| Records | Checked | Violations | Warnings |
+|---|---|---|---|
+| Cattle samples | 3 | 0 | 0 |
+| Pig samples | 7 | 0 | 0 |
+| Poultry samples | 6 | 0 | 0 |
+| Salmon reports | 10 | 0 | 0 |
+| Total | 26 | 0 | 0 |
+
+The demonstration data and the ontology file follow LHO version 1.5.
+
+### Result for example records with planted problems
+
+The shapes were also run with pySHACL on synthetic example records that have the same structure as the DECIDE data: one file with one complete record for each use case, and one file per use case in which problems were planted on purpose. The real laboratory data are not part of this validation. The shapes, the example records, and the validation reports are at https://github.com/sabanoor8867/SHACL-Validation.
+
+| File | Samples | Problems planted | Violations | Warnings |
+|---|---|---|---|---|
+| ideal_example.ttl | 4 | None (one complete record per use case) | 0 | 0 |
+| cattle_example.ttl | 5 | Missing result, pathogen outside the BRD list, two results, province "nan" | 3 | 1 |
+| pig_example.ttl | 4 | Missing result, sample type outside the LHO classes, two production stages | 2 | 1 |
+| poultry_example.ttl | 4 | Genotype "4/91" converted to "491", missing production stage, unreadable date | 3 | 0 |
+| salmon_example.ttl | 4 | Missing mortality, water type "sea", two local authorities, missing date | 4 | 0 |
+
+The file with the complete records passed with no violations and no warnings, and every planted problem was found in the other four files: 12 violations and 2 warnings in 17 records. For example, a cattle sample without a test result received a violation, because a missing result cannot be counted as negative. For each problem, the validation report names the sample, the property, the value, and the reason. The shapes therefore detect the kinds of problems that occur when laboratory exports are converted to RDF, and that a SPARQL query would pass over without a message.
 
 Throughout the notebook, best practices for FAIR data management are emphasized, ensuring that the integrated data remains Findable, Accessible, Interoperable, and Reusable. Additionally, the use of ontologies and RDF enhances the Semantic richness of the data, enabling more advanced analysis and integration with other datasets in the future.
 
