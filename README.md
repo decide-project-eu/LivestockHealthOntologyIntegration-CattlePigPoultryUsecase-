@@ -17,7 +17,7 @@ Next, the notebook focuses on transforming the acquired data into RDF format, wh
 
 # The general view of ontology is shown below.
 
-![image](https://github.com/decide-project-eu/LivestockHealthOntologyIntegration-CattlePigPoultryUsecase-/assets/126476000/a172c45e-449f-4f3e-83c5-a90414b8db4c)
+![Graphical representation of the Livestock Health Ontology (version 1.5) for cattle, pigs, and poultry](images/lho_graph.png)
 
 
 
